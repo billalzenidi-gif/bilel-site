@@ -1,0 +1,536 @@
+Uri: https://bilelzn.framer.website/
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\index.htm
+Content Type: text/html
+
+Uri: https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfAZ9hiA.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\s\inter\v20\UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfAZ9hiA.woff2
+Content Type: font/woff2
+
+Uri: https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfAZBhiI2B.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\s\inter\v20\UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfAZBhiI2B.woff2
+Content Type: font/woff2
+
+Uri: https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfAZFhiI2B.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\s\inter\v20\UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfAZFhiI2B.woff2
+Content Type: font/woff2
+
+Uri: https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfAZJhiI2B.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\s\inter\v20\UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfAZJhiI2B.woff2
+Content Type: font/woff2
+
+Uri: https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfAZNhiI2B.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\s\inter\v20\UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfAZNhiI2B.woff2
+Content Type: font/woff2
+
+Uri: https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfAZthiI2B.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\s\inter\v20\UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfAZthiI2B.woff2
+Content Type: font/woff2
+
+Uri: https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfAZxhiI2B.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\s\inter\v20\UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfAZxhiI2B.woff2
+Content Type: font/woff2
+
+Uri: https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko20yw.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\s\plusjakartasans\v12\LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko20yw.woff2
+Content Type: font/woff2
+
+Uri: https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko40yyygA.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\s\plusjakartasans\v12\LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko40yyygA.woff2
+Content Type: font/woff2
+
+Uri: https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko50yyygA.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\s\plusjakartasans\v12\LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko50yyygA.woff2
+Content Type: font/woff2
+
+Uri: https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko70yyygA.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\s\plusjakartasans\v12\LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko70yyygA.woff2
+Content Type: font/woff2
+
+Uri: https://fonts.gstatic.com/s/plusjakartasans/v12/LDIuaomQNQcsA88c7O9yZ4KMCoOg4Koz4y6qhA.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\s\plusjakartasans\v12\LDIuaomQNQcsA88c7O9yZ4KMCoOg4Koz4y6qhA.woff2
+Content Type: font/woff2
+
+Uri: https://fonts.gstatic.com/s/plusjakartasans/v12/LDIuaomQNQcsA88c7O9yZ4KMCoOg4Koz4yCqhMva.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\s\plusjakartasans\v12\LDIuaomQNQcsA88c7O9yZ4KMCoOg4Koz4yCqhMva.woff2
+Content Type: font/woff2
+
+Uri: https://fonts.gstatic.com/s/plusjakartasans/v12/LDIuaomQNQcsA88c7O9yZ4KMCoOg4Koz4yGqhMva.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\s\plusjakartasans\v12\LDIuaomQNQcsA88c7O9yZ4KMCoOg4Koz4yGqhMva.woff2
+Content Type: font/woff2
+
+Uri: https://fonts.gstatic.com/s/plusjakartasans/v12/LDIuaomQNQcsA88c7O9yZ4KMCoOg4Koz4yOqhMva.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\s\plusjakartasans\v12\LDIuaomQNQcsA88c7O9yZ4KMCoOg4Koz4yOqhMva.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/1K3W8DizY3v4emK8Mb08YHxTbs.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\1K3W8DizY3v4emK8Mb08YHxTbs.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/2A4Xx7CngadFGlVV4xrO06OBHY.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\2A4Xx7CngadFGlVV4xrO06OBHY.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/2BmSa4TZZvFKAZg2DydxTbvKlTU.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\2BmSa4TZZvFKAZg2DydxTbvKlTU.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/2uIBiALfCHVpWbHqRMZutfT7giU.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\2uIBiALfCHVpWbHqRMZutfT7giU.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/43sJ6MfOPh1LCJt46OvyDuSbA6o.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\43sJ6MfOPh1LCJt46OvyDuSbA6o.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/4oIO9fB59bn3cKFWz7piCj28z9s.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\4oIO9fB59bn3cKFWz7piCj28z9s.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/4RAEQdEOrcnDkhHiiCbJOw92Lk.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\4RAEQdEOrcnDkhHiiCbJOw92Lk.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/5A3Ce6C9YYmCjpQx9M4inSaKU.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\5A3Ce6C9YYmCjpQx9M4inSaKU.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/5vvr9Vy74if2I6bQbJvbw7SY1pQ.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\5vvr9Vy74if2I6bQbJvbw7SY1pQ.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/6mJuEAguuIuMog10gGvH5d3cl8.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\6mJuEAguuIuMog10gGvH5d3cl8.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/7pScaNeb6M7n2HF2jKemDqzCIr4.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\7pScaNeb6M7n2HF2jKemDqzCIr4.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/867QObYax8ANsfX4TGEVU9YiCM.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\867QObYax8ANsfX4TGEVU9YiCM.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/8exwVHJy2DhJ4N5prYlVMrEKmQ.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\8exwVHJy2DhJ4N5prYlVMrEKmQ.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/b6Y37FthZeALduNqHicBT6FutY.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\b6Y37FthZeALduNqHicBT6FutY.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/cdAe8hgZ1cMyLu9g005pAW3xMo.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\cdAe8hgZ1cMyLu9g005pAW3xMo.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/CfMzU8w2e7tHgF4T4rATMPuWosA.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\CfMzU8w2e7tHgF4T4rATMPuWosA.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/d3tHnaQIAeqiE5hGcRw4mmgWYU.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\d3tHnaQIAeqiE5hGcRw4mmgWYU.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/DF7bjCRmStYPqSb945lAlMfCCVQ.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\DF7bjCRmStYPqSb945lAlMfCCVQ.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/djqIk3Er2JcAcz7Rup88BdINEw.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\djqIk3Er2JcAcz7Rup88BdINEw.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/DOfvtmE1UplCq161m6Hj8CSQYg.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\DOfvtmE1UplCq161m6Hj8CSQYg.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/DolVirEGb34pEXEp8t8FQBSK4.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\DolVirEGb34pEXEp8t8FQBSK4.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/DpPBYI0sL4fYLgAkX8KXOPVt7c.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\DpPBYI0sL4fYLgAkX8KXOPVt7c.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/DXD0Q7LSl7HEvDzucnyLnGBHM.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\DXD0Q7LSl7HEvDzucnyLnGBHM.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/EOr0mi4hNtlgWNn9if640EZzXCo.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\EOr0mi4hNtlgWNn9if640EZzXCo.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/F5Lmfd3fCAu7TwiYbI4DLWw4ks.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\F5Lmfd3fCAu7TwiYbI4DLWw4ks.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/fXvVh2JeZlehNcEhKHpHH0frSl0.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\fXvVh2JeZlehNcEhKHpHH0frSl0.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/GIryZETIX4IFypco5pYZONKhJIo.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\GIryZETIX4IFypco5pYZONKhJIo.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/GrgcKwrN6d3Uz8EwcLHZxwEfC4.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\GrgcKwrN6d3Uz8EwcLHZxwEfC4.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/H89BbHkbHDzlxZzxi8uPzTsp90.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\H89BbHkbHDzlxZzxi8uPzTsp90.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/I11LrmuBDQZweplJ62KkVsklU5Y.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\I11LrmuBDQZweplJ62KkVsklU5Y.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/Ig8B8nzy11hzIWEIYnkg91sofjo.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\Ig8B8nzy11hzIWEIYnkg91sofjo.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/JeYwfuaPfZHQhEG8U5gtPDZ7WQ.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\JeYwfuaPfZHQhEG8U5gtPDZ7WQ.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/KMFW46iYsEZaUBwXbwPc9nQm71o.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\KMFW46iYsEZaUBwXbwPc9nQm71o.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/n9CXKI3tsmCPeC6MCT9NziShSuQ.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\n9CXKI3tsmCPeC6MCT9NziShSuQ.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/nCpxWS6DaPlPe0lHzStXAPCo3lw.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\nCpxWS6DaPlPe0lHzStXAPCo3lw.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/NNTAT1XAm8ZRkr824inYPkjNeL4.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\NNTAT1XAm8ZRkr824inYPkjNeL4.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/otTaNuNpVK4RbdlT7zDDdKvQBA.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\otTaNuNpVK4RbdlT7zDDdKvQBA.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/Oyn2ZbENFdnW7mt2Lzjk1h9Zb9k.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\Oyn2ZbENFdnW7mt2Lzjk1h9Zb9k.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/OYrD2tBIBPvoJXiIHnLoOXnY9M.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\OYrD2tBIBPvoJXiIHnLoOXnY9M.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/P2qr9PAWBt905929rHfxmneMUG0.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\P2qr9PAWBt905929rHfxmneMUG0.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/qctQFoJqJ9aIbRSIp0AhCQpFxn8.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\qctQFoJqJ9aIbRSIp0AhCQpFxn8.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/qS4UjQYyATcVV9rODk0Zx9KhkY8.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\qS4UjQYyATcVV9rODk0Zx9KhkY8.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/Qx95Xyt0Ka3SGhinnbXIGpEIyP4.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\Qx95Xyt0Ka3SGhinnbXIGpEIyP4.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/QxmhnWTzLtyjIiZcfaLIJ8EFBXU.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\QxmhnWTzLtyjIiZcfaLIJ8EFBXU.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/sQxGYWDlRkDr0eOKqiNRl6g5rs.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\sQxGYWDlRkDr0eOKqiNRl6g5rs.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/syRNPWzAMIrcJ3wIlPIP43KjQs.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\syRNPWzAMIrcJ3wIlPIP43KjQs.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/TBccIZR9kIpkRce5i9ATfPp7a4.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\TBccIZR9kIpkRce5i9ATfPp7a4.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/THWAFHoAcmqLMy81E8hCSdziVKA.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\THWAFHoAcmqLMy81E8hCSdziVKA.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/tKtBcDnBMevsEEJKdNGhhkLzYo.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\tKtBcDnBMevsEEJKdNGhhkLzYo.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/tUSCtfYVM1I1IchuyCwz9gDdQ.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\tUSCtfYVM1I1IchuyCwz9gDdQ.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/tVew2LzXJ1t7QfxP1gdTIdj2o0g.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\tVew2LzXJ1t7QfxP1gdTIdj2o0g.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/u6gJwDuwB143kpNK1T1MDKDWkMc.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\u6gJwDuwB143kpNK1T1MDKDWkMc.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/U9LaDDmbRhzX3sB8g8glTy5feTE.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\U9LaDDmbRhzX3sB8g8glTy5feTE.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/UjFZPDy3qGuDktQM4q9CxhKfIa8.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\UjFZPDy3qGuDktQM4q9CxhKfIa8.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/UTeedEK21hO5jDxEUldzdScUqpg.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\UTeedEK21hO5jDxEUldzdScUqpg.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/vebZUMjGyKkYsfcY73iwWTzLNag.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\vebZUMjGyKkYsfcY73iwWTzLNag.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/VfD2n20yM7v0hrUEBHEyafsmMBY.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\VfD2n20yM7v0hrUEBHEyafsmMBY.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/vFzuJY0c65av44uhEKB6vyjFMg.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\vFzuJY0c65av44uhEKB6vyjFMg.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/VgYFWiwsAC5OYxAycRXXvhze58.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\VgYFWiwsAC5OYxAycRXXvhze58.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/vQyevYAyHtARFwPqUzQGpnDs.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\vQyevYAyHtARFwPqUzQGpnDs.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/wccHG0r4gBDAIRhfHiOlq6oEkqw.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\wccHG0r4gBDAIRhfHiOlq6oEkqw.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/WZ367JPwf9bRW6LdTHN8rXgSjw.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\WZ367JPwf9bRW6LdTHN8rXgSjw.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/xYYWaj7wCU5zSQH0eXvSaS19wo.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\xYYWaj7wCU5zSQH0eXvSaS19wo.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/Y9k9QrlZAqio88Klkmbd8VoMQc.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\Y9k9QrlZAqio88Klkmbd8VoMQc.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/assets/Zwfz6xbVe5pmcWRJRgBDHnMkOkI.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\assets\Zwfz6xbVe5pmcWRJRgBDHnMkOkI.woff2
+Content Type: font/woff2
+
+Uri: https://framerusercontent.com/images/1Fpy3w9PoERri2J1TNuQ85aoJ0Q.png
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\images\1Fpy3w9PoERri2J1TNuQ85aoJ0Q.png
+Content Type: image/png
+
+Uri: https://framerusercontent.com/images/6g2ljOssiyALbfz1rgV0BfUsZA.jpg?width=600&height=1000
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\images\6g2ljOssiyALbfz1rgV0BfUsZA.jpg
+Content Type: image/jpeg
+
+Uri: https://framerusercontent.com/images/9GhiXND9hd957ooKlOj8fWrWY.jpg?scale-down-to=512&width=736&height=1302
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\images\9GhiXND9hd957ooKlOj8fWrWY.jpg
+Content Type: image/jpeg
+
+Uri: https://framerusercontent.com/images/c5E9pkEhKO6BmnqFuXLWa9Xqw34.png?scale-down-to=1024&width=904&height=1200
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\images\c5E9pkEhKO6BmnqFuXLWa9Xqw34-1.png
+Content Type: image/png
+
+Uri: https://framerusercontent.com/images/c5E9pkEhKO6BmnqFuXLWa9Xqw34.png?width=904&height=1200
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\images\c5E9pkEhKO6BmnqFuXLWa9Xqw34.png
+Content Type: image/png
+
+Uri: https://framerusercontent.com/images/cvTg1eaqemrjH2kewiwfkXO8g5Q.jpg?scale-down-to=1024&width=1200&height=2133
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\images\cvTg1eaqemrjH2kewiwfkXO8g5Q-1.jpg
+Content Type: image/jpeg
+
+Uri: https://framerusercontent.com/images/cvTg1eaqemrjH2kewiwfkXO8g5Q.jpg?scale-down-to=2048&width=1200&height=2133
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\images\cvTg1eaqemrjH2kewiwfkXO8g5Q-2.jpg
+Content Type: image/jpeg
+
+Uri: https://framerusercontent.com/images/cvTg1eaqemrjH2kewiwfkXO8g5Q.jpg?width=1200&height=2133
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\images\cvTg1eaqemrjH2kewiwfkXO8g5Q.jpg
+Content Type: image/jpeg
+
+Uri: https://framerusercontent.com/images/djbcRHCD89IflJ1okJAa1J65cuM.png?width=1200&height=600
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\images\djbcRHCD89IflJ1okJAa1J65cuM.png
+Content Type: image/png
+
+Uri: https://framerusercontent.com/images/egWg5GzgxFeuB8zn39VKeio89c.jpg?scale-down-to=1024&width=736&height=1045
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\images\egWg5GzgxFeuB8zn39VKeio89c-1.jpg
+Content Type: image/jpeg
+
+Uri: https://framerusercontent.com/images/egWg5GzgxFeuB8zn39VKeio89c.jpg?width=736&height=1045
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\images\egWg5GzgxFeuB8zn39VKeio89c.jpg
+Content Type: image/jpeg
+
+Uri: https://framerusercontent.com/images/En1SV0rP485Zf5WOrpnHl3Nz658.png?scale-down-to=1024&width=960&height=1200
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\images\En1SV0rP485Zf5WOrpnHl3Nz658-1.png
+Content Type: image/png
+
+Uri: https://framerusercontent.com/images/En1SV0rP485Zf5WOrpnHl3Nz658.png?width=960&height=1200
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\images\En1SV0rP485Zf5WOrpnHl3Nz658.png
+Content Type: image/png
+
+Uri: https://framerusercontent.com/images/fFfSG8ZNglJzytLKnqfvZ4hd9PA.jpg?width=736&height=920
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\images\fFfSG8ZNglJzytLKnqfvZ4hd9PA.jpg
+Content Type: image/jpeg
+
+Uri: https://framerusercontent.com/images/g0QcWrxr87K0ufOxIUFBakwYA8.png
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\images\g0QcWrxr87K0ufOxIUFBakwYA8.png
+Content Type: image/png
+
+Uri: https://framerusercontent.com/images/GaPZ8pbhaPs67BijKfno0dZGYw.webp?scale-down-to=512&width=600&height=600
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\images\GaPZ8pbhaPs67BijKfno0dZGYw-1.webp
+Content Type: image/webp
+
+Uri: https://framerusercontent.com/images/GaPZ8pbhaPs67BijKfno0dZGYw.webp?width=600&height=600
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\images\GaPZ8pbhaPs67BijKfno0dZGYw.webp
+Content Type: image/webp
+
+Uri: https://framerusercontent.com/images/GkhJfmw17Q5eehve51WR25Ijjnk.png?scale-down-to=512&width=880&height=661
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\images\GkhJfmw17Q5eehve51WR25Ijjnk-1.png
+Content Type: image/png
+
+Uri: https://framerusercontent.com/images/GkhJfmw17Q5eehve51WR25Ijjnk.png?width=880&height=661
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\images\GkhJfmw17Q5eehve51WR25Ijjnk.png
+Content Type: image/png
+
+Uri: https://framerusercontent.com/images/GTWhJyJde9nAeuMXqgYJh6jQhrU.jpg?scale-down-to=1024&width=800&height=1200
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\images\GTWhJyJde9nAeuMXqgYJh6jQhrU-1.jpg
+Content Type: image/jpeg
+
+Uri: https://framerusercontent.com/images/GTWhJyJde9nAeuMXqgYJh6jQhrU.jpg?width=800&height=1200
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\images\GTWhJyJde9nAeuMXqgYJh6jQhrU.jpg
+Content Type: image/jpeg
+
+Uri: https://framerusercontent.com/images/hSbSnYWGLq3elsCJfJAmFGgQZOc.png?scale-down-to=1024&width=1200&height=904
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\images\hSbSnYWGLq3elsCJfJAmFGgQZOc-2.png
+Content Type: image/png
+
+Uri: https://framerusercontent.com/images/hSbSnYWGLq3elsCJfJAmFGgQZOc.png?scale-down-to=512&width=1200&height=904
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\images\hSbSnYWGLq3elsCJfJAmFGgQZOc-1.png
+Content Type: image/png
+
+Uri: https://framerusercontent.com/images/hSbSnYWGLq3elsCJfJAmFGgQZOc.png?width=1200&height=904
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\images\hSbSnYWGLq3elsCJfJAmFGgQZOc.png
+Content Type: image/png
+
+Uri: https://framerusercontent.com/images/KBeopEc1n7kY075RG3xWizIA1pw.jpg?width=332&height=498
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\images\KBeopEc1n7kY075RG3xWizIA1pw.jpg
+Content Type: image/jpeg
+
+Uri: https://framerusercontent.com/images/MM7F7DNjn9gGQjHqbiowegENsRY.png?scale-down-to=1024&width=960&height=1200
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\images\MM7F7DNjn9gGQjHqbiowegENsRY-1.png
+Content Type: image/png
+
+Uri: https://framerusercontent.com/images/MM7F7DNjn9gGQjHqbiowegENsRY.png?width=960&height=1200
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\images\MM7F7DNjn9gGQjHqbiowegENsRY.png
+Content Type: image/png
+
+Uri: https://framerusercontent.com/images/p6Im6dfknHAI0ig4NqDcO4WNpc.jpg?scale-down-to=1024&width=898&height=1200
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\images\p6Im6dfknHAI0ig4NqDcO4WNpc-1.jpg
+Content Type: image/jpeg
+
+Uri: https://framerusercontent.com/images/p6Im6dfknHAI0ig4NqDcO4WNpc.jpg?width=898&height=1200
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\images\p6Im6dfknHAI0ig4NqDcO4WNpc.jpg
+Content Type: image/jpeg
+
+Uri: https://framerusercontent.com/images/PjaPY2S6qP6ii6fCxTJHhHU66SM.png?width=1200&height=904
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\images\PjaPY2S6qP6ii6fCxTJHhHU66SM.png
+Content Type: image/png
+
+Uri: https://framerusercontent.com/images/QqqmFNIdzb0HbOiMSHvqZXkwT7w.png?scale-down-to=1024&width=1200&height=1200
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\images\QqqmFNIdzb0HbOiMSHvqZXkwT7w-2.png
+Content Type: image/png
+
+Uri: https://framerusercontent.com/images/QqqmFNIdzb0HbOiMSHvqZXkwT7w.png?scale-down-to=512&width=1200&height=1200
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\images\QqqmFNIdzb0HbOiMSHvqZXkwT7w-1.png
+Content Type: image/png
+
+Uri: https://framerusercontent.com/images/QqqmFNIdzb0HbOiMSHvqZXkwT7w.png?width=1200&height=1200
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\images\QqqmFNIdzb0HbOiMSHvqZXkwT7w.png
+Content Type: image/png
+
+Uri: https://framerusercontent.com/images/RVH4zkV1lqrgOBxt0kw4biqWABU.png?scale-down-to=1024&width=1152&height=2048
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\images\RVH4zkV1lqrgOBxt0kw4biqWABU-1.png
+Content Type: image/png
+
+Uri: https://framerusercontent.com/images/RVH4zkV1lqrgOBxt0kw4biqWABU.png?width=1152&height=2048
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\images\RVH4zkV1lqrgOBxt0kw4biqWABU.png
+Content Type: image/png
+
+Uri: https://framerusercontent.com/images/RYRvZnstUexQMOl8zRyrvDfDT0.png?scale-down-to=1024&width=800&height=1200
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\images\RYRvZnstUexQMOl8zRyrvDfDT0-1.png
+Content Type: image/png
+
+Uri: https://framerusercontent.com/images/RYRvZnstUexQMOl8zRyrvDfDT0.png?width=800&height=1200
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\images\RYRvZnstUexQMOl8zRyrvDfDT0.png
+Content Type: image/png
+
+Uri: https://framerusercontent.com/images/VG4Ga2U7ZktrC75M3Vg8eUynj4M.png?scale-down-to=512&width=600&height=600
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\images\VG4Ga2U7ZktrC75M3Vg8eUynj4M-1.png
+Content Type: image/png
+
+Uri: https://framerusercontent.com/images/VG4Ga2U7ZktrC75M3Vg8eUynj4M.png?width=600&height=600
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\images\VG4Ga2U7ZktrC75M3Vg8eUynj4M.png
+Content Type: image/png
+
+Uri: https://framerusercontent.com/images/z0JmYnLCIS3OdyvpGvmQRLjhl6A.jpg?width=736&height=977
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\images\z0JmYnLCIS3OdyvpGvmQRLjhl6A.jpg
+Content Type: image/jpeg
+
+Uri: https://framerusercontent.com/sites/7nau9Uu5DGdFdStGKj48LB/ADkhiYDeg_GcHPTUwweTUYVqgG_QzK9E7EcqUmPm_vI.QqBBsMhp.mjs
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\sites\7nau9Uu5DGdFdStGKj48LB\ADkhiYDeg_GcHPTUwweTUYVqgG_QzK9E7EcqUmPm_vI.QqBBsMhp.mjs
+Content Type: text/javascript
+
+Uri: https://framerusercontent.com/sites/7nau9Uu5DGdFdStGKj48LB/framer.CeKUEud8.mjs
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\sites\7nau9Uu5DGdFdStGKj48LB\framer.CeKUEud8.mjs
+Content Type: text/javascript
+
+Uri: https://framerusercontent.com/sites/7nau9Uu5DGdFdStGKj48LB/motion.BFdrFMHp.mjs
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\sites\7nau9Uu5DGdFdStGKj48LB\motion.BFdrFMHp.mjs
+Content Type: text/javascript
+
+Uri: https://framerusercontent.com/sites/7nau9Uu5DGdFdStGKj48LB/react.BEDG6OB_.mjs
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\sites\7nau9Uu5DGdFdStGKj48LB\react.BEDG6OB_.mjs
+Content Type: text/javascript
+
+Uri: https://framerusercontent.com/sites/7nau9Uu5DGdFdStGKj48LB/rolldown-runtime.CYC24FXu.mjs
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\sites\7nau9Uu5DGdFdStGKj48LB\rolldown-runtime.CYC24FXu.mjs
+Content Type: text/javascript
+
+Uri: https://framerusercontent.com/sites/7nau9Uu5DGdFdStGKj48LB/script_main.PK3runlm.mjs
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\sites\7nau9Uu5DGdFdStGKj48LB\script_main.PK3runlm.mjs
+Content Type: text/javascript
+
+Uri: https://framerusercontent.com/sites/7nau9Uu5DGdFdStGKj48LB/shared-lib.BryLS-iO.mjs
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\sites\7nau9Uu5DGdFdStGKj48LB\shared-lib.BryLS-iO.mjs
+Content Type: text/javascript
+
+Uri: https://framerusercontent.com/third-party-assets/fontshare/wf/CDEBEFT2R7XKNGXSBBLZGMY4MMHZG75P/HEVKDGQCYDZ7Z6CDVR2ZQGBCTUD6ZARH/BKWEE3VKGTFABE37K2DTH625VUSN2N35.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\third-party-assets\fontshare\wf\CDEBEFT2R7XKNGXSBBLZGMY4MMHZG75P\HEVKDGQCYDZ7Z6CDVR2ZQGBCTUD6ZARH\BKWEE3VKGTFABE37K2DTH625VUSN2N35.woff2
+Content Type: application/octet-stream
+
+Uri: https://framerusercontent.com/third-party-assets/fontshare/wf/LAFFD4SDUCDVQEXFPDC7C53EQ4ZELWQI/PXCT3G6LO6ICM5I3NTYENYPWJAECAWDD/GHM6WVH6MILNYOOCXHXB5GTSGNTMGXZR.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\third-party-assets\fontshare\wf\LAFFD4SDUCDVQEXFPDC7C53EQ4ZELWQI\PXCT3G6LO6ICM5I3NTYENYPWJAECAWDD\GHM6WVH6MILNYOOCXHXB5GTSGNTMGXZR.woff2
+Content Type: application/octet-stream
+
+Uri: https://framerusercontent.com/third-party-assets/fontshare/wf/MPIFA4B3XXRNY2MJDGP6GOOOAF6EOCLO/W5E4ZFYPJ3V6JKMBGHB6YMITK6EWS2XA/QOMBWPST76ICDYF6WOBS7SQ7RBT67QW2.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\third-party-assets\fontshare\wf\MPIFA4B3XXRNY2MJDGP6GOOOAF6EOCLO\W5E4ZFYPJ3V6JKMBGHB6YMITK6EWS2XA\QOMBWPST76ICDYF6WOBS7SQ7RBT67QW2.woff2
+Content Type: application/octet-stream
+
+Uri: https://framerusercontent.com/third-party-assets/fontshare/wf/NID3I7RITWZSKXRCJGOCMP5NOADJK6IG/2HLHGD7OBTWCOHW64YXOE5KFXHU4KJHM/ZHME2QIRFR7UPJ47NLY27RCAFY44CKZJ.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\third-party-assets\fontshare\wf\NID3I7RITWZSKXRCJGOCMP5NOADJK6IG\2HLHGD7OBTWCOHW64YXOE5KFXHU4KJHM\ZHME2QIRFR7UPJ47NLY27RCAFY44CKZJ.woff2
+Content Type: application/octet-stream
+
+Uri: https://framerusercontent.com/third-party-assets/fontshare/wf/P2LQKHE6KA6ZP4AAGN72KDWMHH6ZH3TA/ZC32TK2P7FPS5GFTL46EU6KQJA24ZYDB/7AHDUZ4A7LFLVFUIFSARGIWCRQJHISQP.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\third-party-assets\fontshare\wf\P2LQKHE6KA6ZP4AAGN72KDWMHH6ZH3TA\ZC32TK2P7FPS5GFTL46EU6KQJA24ZYDB\7AHDUZ4A7LFLVFUIFSARGIWCRQJHISQP.woff2
+Content Type: application/octet-stream
+
+Uri: https://framerusercontent.com/third-party-assets/fontshare/wf/TTX2Z3BF3P6Y5BQT3IV2VNOK6FL22KUT/7QYRJOI3JIMYHGY6CH7SOIFRQLZOLNJ6/KFIAZD4RUMEZIYV6FQ3T3GP5PDBDB6JY.woff2
+File Name: C:\Downloaded Web Sites\bilelzn.framer.website\third-party-assets\fontshare\wf\TTX2Z3BF3P6Y5BQT3IV2VNOK6FL22KUT\7QYRJOI3JIMYHGY6CH7SOIFRQLZOLNJ6\KFIAZD4RUMEZIYV6FQ3T3GP5PDBDB6JY.woff2
+Content Type: application/octet-stream
+
